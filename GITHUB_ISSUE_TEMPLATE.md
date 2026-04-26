@@ -35,7 +35,7 @@ The proof demonstrates Bitcoin-native paid delivery for Firecrawl MCP/API respon
 
 Standalone wrapper repo:
 
-WRAPPER_REPO_URL_PLACEHOLDER
+https://github.com/Lumen-Founder/firecrawl-sats402-wrapper
 
 Would Firecrawl maintainers be open to an optional MCP monetization adapter or example showing how Firecrawl MCP/API responses can be delivered through an external SATS-402 paid-delivery layer?
 

@@ -14,4 +14,4 @@ Demo:
 `npm run firecrawl:demo -- --url https://tvp.fund/philosophy/`
 
 Standalone repo:
-WRAPPER_REPO_URL_PLACEHOLDER
+https://github.com/Lumen-Founder/firecrawl-sats402-wrapper

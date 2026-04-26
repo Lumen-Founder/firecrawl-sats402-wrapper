@@ -6,11 +6,11 @@ This is unofficial and optional. It can be moved, edited, or reduced by maintain
 
 The standalone proof repo is:
 
-WRAPPER_REPO_URL_PLACEHOLDER
+https://github.com/Lumen-Founder/firecrawl-sats402-wrapper
 
 Related issue:
 
-FIRECRAWL_ISSUE_URL_PLACEHOLDER
+https://github.com/firecrawl/firecrawl-mcp-server/issues/220
 
 ## Notes
 

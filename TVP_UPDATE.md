@@ -24,6 +24,6 @@ npm run firecrawl:demo -- --url https://tvp.fund/philosophy/
 
 Public artifacts:
 
-- Wrapper repo: WRAPPER_REPO_URL_PLACEHOLDER
-- Firecrawl issue: FIRECRAWL_ISSUE_URL_PLACEHOLDER
-- Draft PR: FIRECRAWL_PR_URL_PLACEHOLDER
+- Wrapper repo: https://github.com/Lumen-Founder/firecrawl-sats402-wrapper
+- Firecrawl issue: https://github.com/firecrawl/firecrawl-mcp-server/issues/220
+- Draft PR: https://github.com/firecrawl/firecrawl-mcp-server/pull/221
